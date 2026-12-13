@@ -4,7 +4,7 @@ A small, encrypted password manager written in Python. It has a desktop window (
 
 ![Demo of the password manager](docs/demo.gif)
 
-▶ [Full demo video with captions (MP4, 66 s)](docs/demo.mp4) · 📖 [How I built it, step by step](docs/HOW_I_BUILT_IT.md)
+[Full demo video with captions (MP4, 66 s)](docs/demo.mp4) · [How I built it, step by step](docs/HOW_I_BUILT_IT.md)
 
 ## Features
 
