@@ -2,7 +2,7 @@
 
 This is the step-by-step record of how this project was made: the command-line version first, then the desktop window, then a Windows launcher, a recorded demo, and finally this repository. Each step explains what was added and why, so you can follow along and build it yourself.
 
-> Built with help from Claude, Anthropic's AI assistant.
+
 
 ---
 
